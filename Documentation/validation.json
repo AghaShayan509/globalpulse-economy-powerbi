@@ -1,19 +1,8 @@
 {
   "data": {
-    "result": "succeededWithWarnings",
+    "result": "succeeded",
     "errorCount": 0,
-    "warningCount": 1,
-    "reportPath": "GlobalPulse.Report",
-    "diagnostics": {
-      "PBIR_SCHEMA_UNREACHABLE": {
-        "severity": "warning",
-        "items": [
-          {
-            "message": "JSON Schema \"https://developer.microsoft.com/json-schemas/fabric/pbip/pbipProperties/1.0.0/schema.json\" could not be fetched; schema validation skipped for: GlobalPulse.pbip",
-            "file": "GlobalPulse.pbip"
-          }
-        ]
-      }
-    }
+    "warningCount": 0,
+    "reportPath": "GlobalEconomy.Report"
   }
 }

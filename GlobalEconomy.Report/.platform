@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Global Economy & Development"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "4b98eeb4-c25f-4624-9ea5-ad82f6690c4e"
+  }
+}

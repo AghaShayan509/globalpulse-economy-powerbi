@@ -1,0 +1,34 @@
+{
+  "name": "GlobalEconomyPremium-6c2cc630-6cc8-4d03-aafc-0e451cd2b80d.json",
+  "dataColors": [
+    "#39D5ED",
+    "#88A2F8",
+    "#277DAA",
+    "#56ABC8",
+    "#8ED6E9",
+    "#4375A8"
+  ],
+  "background": "#071F3B",
+  "foreground": "#EFF8FF",
+  "tableAccent": "#1C84B0",
+  "good": "#85E6DD",
+  "neutral": "#E3C47C",
+  "bad": "#E78E92",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 16,
+      "color": "#EFF8FF"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 13,
+      "color": "#9CBFD8"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 28,
+      "color": "#EFF8FF"
+    }
+  }
+}

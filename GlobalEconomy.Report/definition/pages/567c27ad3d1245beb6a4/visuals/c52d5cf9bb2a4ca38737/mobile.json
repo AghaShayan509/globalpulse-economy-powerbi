@@ -1,0 +1,33 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainerMobileState/2.4.0/schema.json",
+  "position": {
+    "x": 12,
+    "y": 213,
+    "width": 336,
+    "height": 64,
+    "z": 140,
+    "tabOrder": 140
+  },
+  "objects": {
+    "header": [
+      {
+        "properties": {
+          "show": {
+            "expr": {
+              "Literal": {
+                "Value": "true"
+              }
+            }
+          },
+          "text": {
+            "expr": {
+              "Literal": {
+                "Value": "'As of year'"
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+}

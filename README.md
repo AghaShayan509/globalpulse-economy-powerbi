@@ -1,51 +1,42 @@
-# Global Pulse | Global Economy & Development
+# Global Economy & Development
+Native Power BI portfolio project • World Bank WDI • 217 economies • 2010–2024 • eight indicators
 
-**Power BI portfolio project • World Bank WDI • 217 economies • 2010–2024 • Eight indicators**
+![Approved overview design concept](Documentation/Previews/01-Overview-DESIGN-PREVIEW.png)
 
-Global Pulse presents economic output, inflation, real GDP growth, country comparisons and development indicators in a dark navy/cyan dashboard. Its data comes directly from the official World Bank API rather than a synthetic dataset. The report consists of four editable native Power BI pages with phone-specific layouts.
+The image is a **design preview using actual World Bank data**, not a Power BI runtime screenshot. The PBIP is editable and uses native report pages, visual selections and DAX-driven SVG cards.
 
-## Dashboard preview
+## Desktop and phone previews
 
-The images below are **design previews computed from the actual source values**, not Power BI Desktop or Service captures. Open the PBIP project and refresh the semantic model to explore the live native visuals.
-
-![World dashboard](Documentation/Previews/01-World-dashboard-DESIGN-PREVIEW.png)
-
-| Country explorer | Development signals |
+| Countries | Development |
 | --- | --- |
-| ![Country explorer](Documentation/Previews/02-Country-explorer-DESIGN-PREVIEW.png) | ![Development signals](Documentation/Previews/03-Development-DESIGN-PREVIEW.png) |
+| ![Countries](Documentation/Previews/02-Countries-DESIGN-PREVIEW.png) | ![Development](Documentation/Previews/03-Development-DESIGN-PREVIEW.png) |
 
-## What's included
-- **World dashboard:** official world GDP, population, real GDP growth, CPI inflation, historical trends, official regional GDP comparison and reporting coverage.
-- **Country explorer:** choose an economy, review its GDP, GDP per capita, real growth and inflation; compare economies in the snapshot table.
-- **Development signals:** internet usage, life expectancy, unemployment and regional comparisons.
-- **Data model:** native fact/dimension relationships, disconnected selectors for snapshot year and economy, metric notes.
-- **Mobile:** dedicated PBIR phone visual placements; all four pages have native mobile.json layouts.
+[Native mobile layout design preview](Documentation/Previews/05-Phone-DESIGN-PREVIEW.png) · [Data model page design preview](Documentation/Previews/04-Data-Model-DESIGN-PREVIEW.png)
 
-[Phone layout preview](Documentation/Previews/05-phone-DESIGN-PREVIEW.png) · [Data model page](Documentation/Previews/04-Data-model-DESIGN-PREVIEW.png)
+## Report pages
+- Overview: GDP with dynamic historical sparkline and prior-year change, regional metric switch, dual development rings, coverage, macro momentum and country comparison.
+- Countries: selected country with GDP, growth, per-capita benchmark, development profile and country comparisons. Right-click a country on the Overview table to drill through; a Back button returns to the previous view.
+- Development: global and selected country internet adoption, labour market and development comparisons.
+- Data model: fact/dimension model and selector architecture.
+
+## Interactive design
+Select snapshot year for point-in-time metrics. Regional metric switch supports GDP, population, annual real GDP growth and CPI inflation. Standard native visual tooltips provide additional real indicator values. Country selector defaults to Germany if none is chosen. Drillthrough context overrides the country-selector default when a country is passed. Historical trends keep the full 2010–2024 axis; the GDP sparkline ends at selected year. Native phone layouts are included on all pages.
 
 ## Data model
+![Semantic model diagram](Documentation/Previews/Data-Model-Diagram.png)
 
-![Data model and selector architecture](Documentation/Previews/Data-Model-Diagram.png)
+The WDI fact table contains one observation row per economy or aggregate/year. Economy and Year dimensions provide many-to-one relationships; disconnected year, country, region and metric selectors control measures. World and region aggregates are official World Bank published rows; overlapping aggregates are not summed. Source nulls are retained without imputation.
 
-The fact table has exactly one row per economy or official aggregate and year. The Economy dimension and Year dimension provide one-to-many relationships. The snapshot-year selector is disconnected so historical charts do not collapse to a single year. World and regional statistics use official WDI aggregates, not sums of overlapping data. Missing source observations remain null.
-
-## Source and data quality
-
-The World Bank: World Development Indicators ([WDI](https://datatopics.worldbank.org/world-development-indicators/)). API release last updated 16 December 2026; snapshot retrieved 23 December 2026. Data use subject to the [World Bank dataset terms](https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets); see [data attribution and metric dictionary](Documentation/README.md). Kaggle's World Bank WDI collection was considered, but direct upstream data provided the current official values.
-
-At the 2024 snapshot, world nominal GDP is approximately **USD 111.93 trillion**, population **8.14 billion**, annual real GDP growth **3.0%**, and CPI inflation **3.1%**. GDP was available for 200 of the 217 nonaggregate economies (92%). These are published observations, not estimates created for the portfolio.
+## Data and license
+The World Bank: World Development Indicators ([WDI](https://datatopics.worldbank.org/world-development-indicators/)). API last updated 16 December 2026; snapshot retrieved 23 December 2026. Data use subject to [World Bank dataset terms](https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets); see [data attribution and metric dictionary](Documentation/README.md). Direct official data was used rather than an older Kaggle copy of the collection.
 
 [Source rows](Documentation/WDI_observations.csv) · [Economy metadata](Documentation/WDI_economies.csv) · [Audit](Documentation/audit.json)
 
-## Open the project
+## Open
+Download the full repository. Keep the Report and SemanticModel directories together. Open GlobalEconomy.pbip in current Power BI Desktop for Windows, then Refresh. No absolute data source paths or credentials. Verify interactive drillthrough, gradient image rendering and phone layouts in your Power BI installation; schema validation cannot substitute for a live render.
 
-1. Download or clone the full repository. Keep the Report and SemanticModel directories together.
-2. Open **GlobalPulse.pbip** using an up-to-date Power BI Desktop for Windows.
-3. Refresh the semantic model. The Power Query source data are embedded; no local absolute path or credentials are required.
-4. Select a year and economy, and use report navigation or View → Mobile layout to inspect the phone version.
+## Verification
+Microsoft report-authoring CLI: **0 errors and 0 warnings**. Independently checked 56 desktop visual bounds and field references, 51 native mobile placements, model relationships, static SVG syntax and source values. [Validation](Documentation/validation.json) · [V2 audit](Documentation/V2-audit.json). The PBIP has not been rendered in Desktop or Power BI Service in this environment, and live DAX evaluation and interactions still require Power BI runtime verification.
 
-Report-authoring CLI validation returned **0 errors and 1 schema retrieval warning** (the top-level PBIP schema endpoint was unreachable); this is not a DAX engine/rendering test. See [validation](Documentation/validation.json). Desktop and phone runtime rendering require verification in Power BI. No third-party custom visuals.
-
-## Technical stack
-
-Power BI Desktop • PBIP / PBIR • TMSL semantic model • Power Query M • DAX • native charts and SVG image cards • CSV source snapshot • World Bank API
+## Stack
+Power BI Desktop • PBIP/PBIR • TMSL model • Power Query M • DAX • native visuals and SVG cards • official public data.
