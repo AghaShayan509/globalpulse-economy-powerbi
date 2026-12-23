@@ -1,0 +1,74 @@
+{
+  "years": [
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "economies": 217,
+  "fact_rows": 3375,
+  "indicator_coverage": {
+    "GDP": {
+      "available_2024": 200,
+      "world_2024": 111929253908205,
+      "lastupdated": "2026-12-16"
+    },
+    "Population": {
+      "available_2024": 217,
+      "world_2024": 8142081411,
+      "lastupdated": "2026-12-16"
+    },
+    "Inflation": {
+      "available_2024": 176,
+      "world_2024": 3.06587783058698,
+      "lastupdated": "2026-12-16"
+    },
+    "Real growth": {
+      "available_2024": 200,
+      "world_2024": 2.98309191782802,
+      "lastupdated": "2026-12-16"
+    },
+    "GDP per capita": {
+      "available_2024": 200,
+      "world_2024": 13747.007461383,
+      "lastupdated": "2026-12-16"
+    },
+    "Unemployment": {
+      "available_2024": 182,
+      "world_2024": 4.80630170632427,
+      "lastupdated": "2026-12-16"
+    },
+    "Internet use": {
+      "available_2024": 181,
+      "world_2024": 72.3,
+      "lastupdated": "2026-12-16"
+    },
+    "Life expectancy": {
+      "available_2024": 217,
+      "world_2024": 73.4830732048507,
+      "lastupdated": "2026-12-16"
+    }
+  },
+  "source_urls": {
+    "economies": "https://api.worldbank.org/v2/country?format=json&per_page=300",
+    "GDP": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.CD?date=2010:2024&source=2&format=json&per_page=20000",
+    "Population": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?date=2010:2024&source=2&format=json&per_page=20000",
+    "Inflation": "https://api.worldbank.org/v2/country/all/indicator/FP.CPI.TOTL.ZG?date=2010:2024&source=2&format=json&per_page=20000",
+    "Real growth": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.KD.ZG?date=2010:2024&source=2&format=json&per_page=20000",
+    "GDP per capita": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?date=2010:2024&source=2&format=json&per_page=20000",
+    "Unemployment": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2010:2024&source=2&format=json&per_page=20000",
+    "Internet use": "https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?date=2010:2024&source=2&format=json&per_page=20000",
+    "Life expectancy": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?date=2010:2024&source=2&format=json&per_page=20000"
+  }
+}

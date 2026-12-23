@@ -1,0 +1,6 @@
+The World Bank: World Development Indicators (WDI): World Bank and indicator-specific upstream data providers.
+API snapshot retrieved 2026-12-23; release metadata lastupdated 2026-12-16.
+https://datatopics.worldbank.org/world-development-indicators/
+https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets
+https://creativecommons.org/licenses/by/4.0/
+The WDI data are licensed under CC BY 4.0 unless otherwise stated for a particular indicator or provider. The dashboard design, transformed extracts and commentary are independent and imply no endorsement. See audit.json for exact API URLs and Documentation/README.md for indicator definitions.
